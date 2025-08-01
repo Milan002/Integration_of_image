@@ -1,0 +1,65 @@
+# Requirements file for the AI Engineer Assignment
+# Seamless Person-Scene Integration Pipeline
+
+# Core Computer Vision Libraries
+opencv-python>=4.8.0
+numpy>=1.21.0
+scipy>=1.9.0
+scikit-image>=0.19.0
+Pillow>=9.0.0
+
+# Machine Learning and AI Libraries
+scikit-learn>=1.1.0
+matplotlib>=3.5.0
+
+# Advanced Image Processing (Optional but recommended)
+# rembg>=2.0.0              # For AI-based background removal
+# torch>=1.12.0             # For deep learning models
+# torchvision>=0.13.0       # For computer vision models
+# tensorflow>=2.9.0         # Alternative deep learning framework
+
+# Utility Libraries
+pathlib2>=2.3.0            # Enhanced path handling (for older Python versions)
+tqdm>=4.64.0               # Progress bars
+argparse                   # Command line argument parsing (built-in)
+logging                    # Logging functionality (built-in)
+
+# Development and Testing (Optional)
+pytest>=7.0.0              # Testing framework
+black>=22.0.0              # Code formatting
+flake8>=4.0.0              # Linting
+mypy>=0.950                # Type checking
+
+# Performance Optimization (Optional)
+numba>=0.56.0              # JIT compilation for numerical functions
+# cupy-cuda11x>=11.0.0     # GPU acceleration with CUDA (NVIDIA GPUs only)
+
+# Additional Computer Vision Tools (Optional)
+# kornia>=0.6.0            # Differentiable computer vision library
+# albumentations>=1.2.0    # Advanced image augmentation
+
+# Image Quality Assessment (Optional)
+# lpips>=0.1.4             # Learned Perceptual Image Patch Similarity
+# pytorch-fid>=0.3.0       # Fréchet Inception Distance
+
+# Note: Lines starting with # are commented out optional dependencies
+# Uncomment them if you want to use the corresponding features
+
+# Installation instructions:
+# 1. Create a virtual environment:
+#    python -m venv venv
+#    source venv/bin/activate  # On Windows: venv\Scripts\activate
+#
+# 2. Install requirements:
+#    pip install -r requirements.txt
+#
+# 3. For GPU acceleration (NVIDIA GPUs):
+#    pip install cupy-cuda11x  # Adjust CUDA version as needed
+#
+# 4. For AI-based background removal:
+#    pip install rembg
+#
+# 5. For deep learning models:
+#    pip install torch torchvision  # or tensorflow
+
+# Minimum Python version: 3.8+
